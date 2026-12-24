@@ -543,18 +543,3 @@
   justify-content: center;
   margin-top: 155px;
 }
-
-
-/* Responsive Design */
-@media (max-width: 320px){
-  .background-image-navhero{
-    background-image: url(general-images/background-mountains.jpg);
-    background-size: cover;
-    width: 100%;
-    height: 1000px;
-    background-position:center -275px;
-    z-index: 20;
-    background-attachment: fixed;
-    position: relative;
-  }
-}
